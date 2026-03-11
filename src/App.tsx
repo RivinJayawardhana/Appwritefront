@@ -122,11 +122,11 @@ function App() {
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div>
                   <label className="block text-sm font-medium text-stone-400 mb-1.5">Event Type</label>
-                  <div className="flex gap-2">
+                  <div className="flex flex-col sm:flex-row gap-2">
                     <select
                       value={eventType}
                       onChange={(e) => setEventType(e.target.value)}
-                      className="flex-1 px-4 py-2.5 rounded-lg bg-stone-800/80 border border-stone-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500/50"
+                      className="w-full sm:flex-1 px-4 py-2.5 rounded-lg bg-stone-800/80 border border-stone-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500/50"
                     >
                       {EVENT_TYPES.map((t) => (
                         <option key={t} value={t}>{t}</option>
@@ -138,7 +138,7 @@ function App() {
                         placeholder="Custom type"
                         value={customType}
                         onChange={(e) => setCustomType(e.target.value)}
-                        className="flex-1 px-4 py-2.5 rounded-lg bg-stone-800/80 border border-stone-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500/50"
+                        className="w-full sm:flex-1 px-4 py-2.5 rounded-lg bg-stone-800/80 border border-stone-600/50 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500/50"
                       />
                     )}
                   </div>
